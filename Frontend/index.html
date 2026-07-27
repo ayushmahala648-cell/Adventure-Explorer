@@ -1,0 +1,34 @@
+<!-- ! ! ! ! ! THIS PROJECT IS RELYING UPON DEMO.JS FILE AND A LOCALHOST API AT SCRIMBA FOLDER ! ! ! ! ! -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1>welcome to amazing adventures of world</h1>
+    <h4>select the country continent to see various places</h4>
+
+    <form>
+        <label for="continent">1. Enter the continent you want to see</label>
+        <input type="text" id="continent"><br>
+        <label for="country">2. Enter the country you want to see</label>
+        <input type="text" id="country"><br>
+        <h4>Choose if it is open to public</h4>
+        <input type="radio" id="yes" name="is_open_to_public" value="true">
+        <label for="yes" >yes</label>
+        <input type="radio" id="no" name="is_open_to_public" value="false">
+        <label for="no">no</label>
+        <br>
+        
+        <button type="submit" id="search">Search</button>
+    </form>
+
+    <ol></ol>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.13.2/dist/axios.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

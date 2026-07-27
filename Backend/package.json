@@ -1,0 +1,13 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "A simple REST api which give various adventure destionations all around the world. Created using HTTP module of node.js",
+  "license": "ISC",
+  "author": "Ayush Mahala",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  }
+}
